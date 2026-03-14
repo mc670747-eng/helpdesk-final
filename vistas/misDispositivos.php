@@ -1,6 +1,9 @@
-<?php include "header.php";
-?>
-
+<?php 
+  include "header.php";
+  if (isset($_SESSION['usuario']) && 
+      $_SESSION['usuario']['rol'] == 1){
+  
+ ?>
 <!-- Page Content -->
 <div class="container">
   <div class="card border-0 shadow my-5">
@@ -10,5 +13,11 @@
      
   </div>
 </div>
+<?php 
 
-<?php include "footer.php" ?>
+  include "footer.php";
+      }else{
+        header("Location:../index.html");
+      }
+  
+ ?>
