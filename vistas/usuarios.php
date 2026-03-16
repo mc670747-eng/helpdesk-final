@@ -1,33 +1,38 @@
 <?php 
-  include "header.php";
-  if (isset($_SESSION['usuario']) && $_SESSION['usuario']['rol'] == 2){
-  
- ?>
-<!-- Page Content -->
+include "header.php";
+
+if (isset($_SESSION['usuario']) && $_SESSION['usuario']['rol'] == 2){
+?>
+
 <div class="container">
   <div class="card border-0 shadow my-5">
     <div class="card-body p-5">
+
       <h1 class="fw-light">Administrar Usuarios.</h1>
-      <p class="lead">
-         <button class ="btn btn_primary" data-toggle="modal" data-target="#modalAgregarUsuarios">Agregar usuario</button>      
-         <hr>
-         <div id ="tablaUsuariosLoad"></div>
-        
-  </p>
+
+      <button class="btn btn-primary"
+      data-toggle="modal"
+      data-target="#modalAgregarUsuarios">
+      Agregar usuario
+      </button>
+
+      <hr>
+
+      <div id="tablaUsuariosLoad"></div>
+
+    </div>
   </div>
 </div>
 
-
-
 <?php 
-  include "usuarios/modalAgregar.php";
+include "usuarios/modalAgregar.php";
+include "footer.php";
+?>
 
-  include "footer.php";
-  ?>
-    <script src="../public/js/usuarios/usuarios.js"></script>
+<script src="../public/js/usuarios/usuarios.js"></script>
+
 <?php
-      }else{
-        header("Location:../index.html");
-      } 
-  
- ?>
+}else{
+  header("Location:../index.html");
+}
+?>

@@ -1,13 +1,13 @@
 <!-- Modal -->
 
-<form id="formAgregarUsuario" method="POST" onsubmit="return agregarNuevoUsuario()">
+<form id="frmAgregarUsuario" method="POST" onsubmit="return agregarNuevoUsuario()">
 
-<div class="modal fade" id="modalAgregarUsuarios" tabindex="-1" role="dialog">
+<div class="modal fade" id="modalAgregarUsuarios" tabindex="-1" role="dialog" aria-labelledby="examen">
   <div class="modal-dialog modal-lg" role="document">
     <div class="modal-content">
 
       <div class="modal-header">
-        <h5 class="modal-title">Agregar nuevo usuario</h5>
+        <h5 class="modal-title">Agregar usuario</h5>
         <button type="button" class="close" data-dismiss="modal">
           <span>&times;</span>
         </button>
@@ -48,7 +48,7 @@
           </div>
 
           <div class="col-sm-4">
-            <label>Telefono</label>
+            <label>Teléfono</label>
             <input type="text" class="form-control" id="telefono" name="telefono">
           </div>
         </div>
